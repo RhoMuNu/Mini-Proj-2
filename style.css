@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+section {
+    border: 2px solid #ccc;
+    padding: 15px;
+    margin-bottom: 20px;
+    background: #f9f9f9;
+}
+
+#courseList li {
+    cursor: pointer;
+    padding: 5px;
+    border-bottom: 1px solid #ddd;
+}
+
+#courseList li:hover {
+    background-color: #eef;
+}
+
+#errorMsg {
+    color: red;
+    font-weight: bold;
+}
